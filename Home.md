@@ -1,1 +1,1 @@
-Welcome to the lock_rp wiki!
+Vítej na Lock RP wiki, kde nalezneš veškerá pravidla našeho serveru!
